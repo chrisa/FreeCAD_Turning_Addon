@@ -25,9 +25,9 @@
 import FreeCAD
 import Part
 import Path
-import PathScripts.PathLog as PathLog
-import PathScripts.PathOp as PathOp
-import PathScripts.PathUtils as PathUtils
+import CAM.Path.Log as PathLog
+import CAM.Path.Op.Base as PathOp
+import CAM.PathScripts.PathUtils as PathUtils
 # import PathScripts.PathGeom as PathGeom
 
 from PySide import QtCore
@@ -208,7 +208,7 @@ class ObjectOp(PathOp.ObjectOp):
         opTool = obj.ToolController.Tool
 
         # only toolbits are supported
-        if isinstance(opTool, Path.Tool):
+        if isinstance(opTool, Path.Tool.ToolBit):
             raise RuntimeError(translate('PathTurn', "Path Turn: Legacy Tools Not Supported "))
 
         # create a liblathe tool and assign the toolbit parameters

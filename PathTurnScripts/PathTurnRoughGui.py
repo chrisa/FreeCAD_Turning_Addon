@@ -25,8 +25,8 @@
 import FreeCAD
 import PathTurnScripts.PathTurnBaseGui as PathTurnBaseGui
 import PathTurnScripts.PathTurnRough as PathTurnRough
-import PathScripts.PathLog as PathLog
-import PathScripts.PathOpGui as PathOpGui
+import CAM.Path.Log as PathLog
+import CAM.Path.Op.Gui.Base as PathOpGui
 
 from PySide import QtCore
 
@@ -57,9 +57,9 @@ class TaskPanelOpPage(PathTurnBaseGui.TaskPanelTurnBase):
 Command = PathOpGui.SetupOperation('TurnRough',
                                    PathTurnRough.Create,
                                    TaskPanelOpPage,
-                                   'Path-TurnRough',
-                                   QtCore.QT_TRANSLATE_NOOP("PathTurnRough", "Turn Rough"),
-                                   QtCore.QT_TRANSLATE_NOOP("PathTurnRough",
+                                   'CAM_TurnRough',
+                                   QtCore.QT_TRANSLATE_NOOP("CAM_TurnRough", "Turn Rough"),
+                                   QtCore.QT_TRANSLATE_NOOP("CAM_TurnRough",
                                                             "Creates a Path Turning Roughing object from a features of a base object"),
                                    PathTurnRough.SetupProperties)
 

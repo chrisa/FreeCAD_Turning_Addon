@@ -25,8 +25,8 @@
 import FreeCAD
 import PathTurnScripts.PathTurnBaseGui as PathTurnBaseGui
 import PathTurnScripts.PathTurnFace as PathTurnFace
-import PathScripts.PathLog as PathLog
-import PathScripts.PathOpGui as PathOpGui
+import CAM.Path.Log as PathLog
+import CAM.Path.Op.Gui.Base as PathOpGui
 
 from PySide import QtCore
 
@@ -57,9 +57,9 @@ class TaskPanelOpPage(PathTurnBaseGui.TaskPanelTurnBase):
 Command = PathOpGui.SetupOperation('TurnFace',
                                    PathTurnFace.Create,
                                    TaskPanelOpPage,
-                                   'Path-TurnFace',
-                                   QtCore.QT_TRANSLATE_NOOP("PathTurnFace", "Turn Face"),
-                                   QtCore.QT_TRANSLATE_NOOP("PathTurnFace",
+                                   'CAM_TurnFace',
+                                   QtCore.QT_TRANSLATE_NOOP("CAM_TurnFace", "Turn Face"),
+                                   QtCore.QT_TRANSLATE_NOOP("CAM_TurnFace",
                                                             "Creates a Turning Facing object from a features of a base object"),
                                    PathTurnFace.SetupProperties)
 
